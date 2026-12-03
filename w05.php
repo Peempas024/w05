@@ -15,7 +15,6 @@ require_once __DIR__ . '/includes/navbar.php';
             return $data;
         }
         $fullname = $email = $phone = $member_type = "";
-        $fullnameErr = $emailErr = $phoneErr = $memberErr = "";    
         if ($_SERVER["REQUEST_METHOD"] == "POST") { 
             $fullname = test_input($_POST["fullname"]);
             $email = test_input($_POST["email"]);
@@ -54,8 +53,7 @@ require_once __DIR__ . '/includes/navbar.php';
                 <br>
 
                 <input type="submit" name="submit" value="Register"
-                class="bg-cyan-600 border-6 border-double border-black" text-white rounded-md p-5 m-5>  
-            </form>
+                    class="bg-cyan-600 border-6 border-double border-black text-white rounded-md p-5 m-5">
 
         <?php } ?>
     </div>

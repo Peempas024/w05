@@ -6,6 +6,7 @@ $navItems = [
     'form' => ['label' => 'Form', 'href' => 'form.php'],
     'bio'     => ['label' => 'Bio', 'href' => 'bio.php'],
     'courses' => ['label' => 'Courses', 'href' => 'courses.php'],
+    'w05' => ['label' => 'W05', 'href' => 'w05.php']
 ];
 ?>
 <header class="no-print sticky top-0 z-50 border-b border-cyan-400/20 bg-black/70 backdrop-blur-xl" x-data="{ menuOpen: false }">
